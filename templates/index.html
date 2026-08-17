@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Price Prediction</title>
+</head>
+<body>
+    <h2>House Price Prediction</h2>
+    <form action="/predict" method="post">
+        MedInc: <input type="text" name="MedInc"><br><br>
+        HouseAge: <input type="text" name="HouseAge"><br><br>
+        AveRooms: <input type="text" name="AveRooms"><br><br>
+        AveBedrms: <input type="text" name="AveBedrms"><br><br>
+        Population: <input type="text" name="Population"><br><br>
+        AveOccup: <input type="text" name="AveOccup"><br><br>
+        Latitude: <input type="text" name="Latitude"><br><br>
+        Longitude: <input type="text" name="Longitude"><br><br>
+
+        <input type="submit" value="Predict">
+
+        <h3>{{prediction}}</h3>
+    </form>
+</body>
+</html>
