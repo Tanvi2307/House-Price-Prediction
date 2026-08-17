@@ -1,4 +1,4 @@
-# House Price Prediction API
+# House Price Prediction
 
 ## Description
 This project trains a Linear Regression model using scikit-learn and exposes it via a Flask API.
